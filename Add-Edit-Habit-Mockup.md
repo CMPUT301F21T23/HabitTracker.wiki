@@ -1,1 +1,1 @@
-[[https://github.com/CMPUT301F21T23/HabitTracker/tree/zarif-habit-view/doc/ui_mockups/MockupZ1.png|alt=MockupZ1]]
+[[https://github.com/CMPUT301F21T23/HabitTracker/zarif-habit-view/doc/ui_mockups/MockupZ1.png|alt=MockupZ1]]
