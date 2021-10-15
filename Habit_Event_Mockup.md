@@ -19,6 +19,9 @@ As a doer, I want to view a given habit event and all its available details.
 ## US 02.06.01
 As a doer, I want to delete a habit event of mine.
 
+## US 02.01.01
+As a doer, I want to denote a habit event when I have done a habit as planned.
+
 ## US 02.03.01
 As a doer, I want a habit event to have an optional photograph to record what happened.
 
