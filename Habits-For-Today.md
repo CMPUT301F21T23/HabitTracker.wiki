@@ -1,0 +1,1 @@
+[[https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/HomeUIMockup.png|alt=HomeUIMockup.png]]
