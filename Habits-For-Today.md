@@ -2,5 +2,5 @@
 
 This Mockup covers the following requirements:
 
-US 01.08.01
-As a doer, I want to see a list of all my habits.
+US 01.07.01
+As a doer, I want to see what habits I need to do today.
