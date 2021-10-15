@@ -1,6 +1,6 @@
 [[https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/HabitListUIMockup.png|alt=HabitListUIMockup.png]]
 
-# This Mockup covers the following requirements:
+# Requirements:
 
 ## US 01.08.01
 As a doer, I want to see a list of all my habits.
