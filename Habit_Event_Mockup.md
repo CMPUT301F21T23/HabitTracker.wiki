@@ -3,7 +3,7 @@
 # Requirements
 This mockup includes the following requirements.
 
-##US 06.01.01
+## US 06.01.01
 As a doer, I want a habit event to have an optional location to record where it happened.
 
 ## US 02.05.01
