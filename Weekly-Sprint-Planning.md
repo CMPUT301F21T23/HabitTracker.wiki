@@ -32,8 +32,10 @@ John: Habit Event List Back End
 
 Zarif: Friend Request List
 
-Paola: Habit List/ Habits for today
+Paola: Habit List / Habits for today
 
-Jie: User/password login/ logout
+Jie: User/password login / logout
 
-Aparna: Continue on map UI/ geolocation in database
+Aparna: Continue on map UI / geolocation in database
+
+Nick: Progress of a habit
