@@ -17,5 +17,23 @@ Object Classes(based on CRC): Paola
 
 ## Completed Goals:
 Aparna: Done (working map in test app, current location, map markers)
+
 Zarif: Done (firestore-collections, database test cases, backend database management)
-Paola: Done ()
+
+Paola: Done (back end classes, on pull request,hash password)
+
+John: Done (UML)
+
+Jie: Incomplete (image upload/display)
+
+## Goals for 10/30/2021:
+
+John: Habit Event List Back End
+
+Zarif: Friend Request List
+
+Paola: Habit List/ Habits for today
+
+Jie: User/password login/ logout
+
+Aparna: Continue on map UI/ geolocation in database
