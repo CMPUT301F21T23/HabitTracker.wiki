@@ -26,7 +26,7 @@ John: Done (UML)
 
 Jie: Incomplete (image upload/display)
 
-## Goals for 10/30/2021:
+## Goals for 10/31/2021:
 
 John: Habit Event List Back End
 
