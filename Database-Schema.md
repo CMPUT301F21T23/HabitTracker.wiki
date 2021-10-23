@@ -13,4 +13,8 @@ This is the top-level collection
 
 ## Habits
 
+This is a subcollection of the Users collection.
+
 ## HabitEvents
+
+This is a subcollection of the Habits collection.
