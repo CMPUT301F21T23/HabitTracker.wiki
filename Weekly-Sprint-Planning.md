@@ -34,7 +34,7 @@ Zarif: Friend Request List
 
 Paola: Habit List / Habits for today
 
-Jie: User/password login / logout
+Jie: User/password login / logout; Fix the Profile page UI
 
 Aparna: Continue on map UI / geolocation in database
 
