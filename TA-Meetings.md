@@ -13,6 +13,7 @@
  - Updated requirements
 ## Conclusion
  TA answered requirement questions.
+
  TA recommended multiple meetings per week.
 
 
