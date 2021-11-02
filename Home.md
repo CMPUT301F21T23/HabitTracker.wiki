@@ -13,6 +13,9 @@ CCID: aparna4 - GitHub Username: coconutwaters
 
 CCID: jie - GitHub Username: Jie-F
 
+## Model Documentation
+
+-[[Database Schematic|Database Schema]]
 
 ## UI Mockups
 -[[List of Habits for today|Habits For Today]]
@@ -26,6 +29,8 @@ CCID: jie - GitHub Username: Jie-F
 -[[Add/Edit Habit|Add or Edit Habit Mockup]]
 
 -[[View Habit|View Habit Details]]
+
+-[[Profile/Login|Profile, People List, and Login Register Mockups]]
 
 
 ## Other Documentation
