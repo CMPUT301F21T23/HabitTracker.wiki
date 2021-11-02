@@ -23,8 +23,14 @@ CCID: jie - GitHub Username: Jie-F
 
 -[[List of Habits|All Habits List]]
 
--[[View/Edit Habit|Add or Edit Habit Mockup]]
+-[[Add/Edit Habit|Add or Edit Habit Mockup]]
+
+-[[View Habit|View Habit Details]]
 
 
 ## Other Documentation
-[[CRC Outline|CRC]]
+-[[CRC Outline|CRC]]
+
+-[[TA Meetings|TA Meetings]]
+
+-[[CRC Outline|CRC]]
