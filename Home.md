@@ -17,7 +17,7 @@ CCID: jie - GitHub Username: Jie-F
 
 ## Model Documentation
 
--[[Database Schematic|Database Schema]] Database Structure
+-[[Database Schematic|Database Schema]]: Database Structure
 
 ## UI Mockups
 -[[List of Habits for today|Habits For Today]] 
