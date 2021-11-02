@@ -55,3 +55,11 @@ Jie: User/password login / logout; Fix the Profile page UI
 Aparna: Continue on map UI / geolocation in database
 
 Nick: Progress of a habit
+
+# 11/2/2021 Meeting
+
+## Agenda
+
+1. Grading of part 2 feedback.
+
+2. Question about CRC Cards format, same as class exercise?
