@@ -1,5 +1,7 @@
 # HabitTracker
 
+This project is a program that's purpose is to help keep track of the user's habits. A user has the ability to socially share their habits and see others' habits. This project is for use in CMPUT-301 Fall 2021 at the University of Alberta.
+
 ## Member List
 CCID: mahfuz - GitHub Username: zarifmahfuz
 
@@ -37,3 +39,5 @@ CCID: jie - GitHub Username: Jie-F
 -[[CRC Outline|CRC]]
 
 -[[TA Meetings|TA Meetings]]
+
+-[[Weekly Sprints|Weekly Sprint Planning]]
