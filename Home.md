@@ -17,12 +17,12 @@ CCID: jie - GitHub Username: Jie-F
 
 ## Model Documentation
 
--[[Database Schematic|Database Schema]]
+-[[Database Schematic|Database Schema]] Database Structure
 
 ## UI Mockups
--[[List of Habits for today|Habits For Today]]
+-[[List of Habits for today|Habits For Today]] 
 
--[[View/Edit Habit Event List|HAbit_Event_Mockup]]
+-[[View/Edit Habit Event List|Habit_Event_Mockup]] 
 
 -[[Sharing Habits|Habit Sharing Mockup]]
 
