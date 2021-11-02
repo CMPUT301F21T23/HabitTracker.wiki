@@ -29,7 +29,7 @@ Object Classes(based on CRC): Paola
 
 2. General talk about where the project is headed based on completed work so far.
 
-3. Discuss and assign new tasks for each member to work on.
+3. Discuss and assign new tasks for each member to work on, specifically, program back-end logic(habit list/freinds list/habit event list) and some extra features(progress/maps/login).
 
 ## Completed Goals:
 Aparna: Done (working map in test app, current location, map markers)
