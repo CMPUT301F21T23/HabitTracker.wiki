@@ -1,4 +1,4 @@
 ## UI Mockups
 
 ## Other Documentation
-[Link Text|CRC]
+[[Link Text|CRC]]
