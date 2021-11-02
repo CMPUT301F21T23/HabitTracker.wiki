@@ -37,5 +37,3 @@ CCID: jie - GitHub Username: Jie-F
 -[[CRC Outline|CRC]]
 
 -[[TA Meetings|TA Meetings]]
-
--[[CRC Outline|CRC]]
