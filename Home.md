@@ -1,6 +1,6 @@
 # HabitTracker
 
-This project is a program that's purpose is to help keep track of the user's habits. A user has the ability to socially share their habits and see others' habits. This project is for use in CMPUT-301 Fall 2021 at the University of Alberta.
+This project is an android program that's purpose is to help keep track of the user's habits. A user has the ability to socially share their habits and see others' habits. This project is developed using Android Studio and for use in CMPUT-301 Fall 2021 at the University of Alberta.
 
 ## Member List
 CCID: mahfuz - GitHub Username: zarifmahfuz
