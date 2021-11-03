@@ -4,7 +4,7 @@
  - wielgus
  - Jie
  - aparna4
- - Zarid
+ - Zarif
  - Paola
 
 ## Agenda:
@@ -86,5 +86,36 @@ Every little thing should be added.
 
 FIX USER PAGES:
 * Move checklist up.
+
+
+# 11/2/2021 TA Meeting
+## Attendance
+ - yongquan
+ - wielgus
+ - Jie
+ - aparna4
+ - Zarif
+ - Paola
+
+## Agenda:
+- Question about grading of part 2
+  - Feedback for backlog
+  - CRC EXPECTATIONS
+- Demo
+- Expectations for Project Part 3 Submission
+
+## Conclusion
+
+CRC is expected to be done in the form of cards:
+Functionality: different function to implement within the class, basically the functions within this class.
+Collaborators:  if habit is a collaborator, includes all attributes 
+They expect a VERY DETAILED CRC, VERY different from expectations during lecture activities.
+
+The group is planning to meet with the TA that graded our assignment to ask more questions
+
+* Jie will put Meeting Minutes in Wiki.
+* Paola will correct CRC cards
+* Paola will create labels for points and risk assessment.
+* The team will split up testing between themselves
 
 
