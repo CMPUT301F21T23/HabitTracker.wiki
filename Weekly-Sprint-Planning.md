@@ -63,3 +63,15 @@ Nick: Progress of a habit
 1. Grading of part 2 feedback.
 
 2. Question about CRC Cards format, same as class exercise?
+
+## Completed
+
+John: Done (Event List back end, change some format)
+
+Aparna: Done (Map within app/ needs link with habit events)
+
+Jie: Done (image mostly done, Profile logic done/needs back end)
+
+Paola: Done (habit list)
+
+Zarif: Done (Following/followers/requests still working)
