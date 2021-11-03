@@ -64,6 +64,8 @@ Nick: Progress of a habit
 
 2. Question about CRC Cards format, same as class exercise?
 
+3. Demo progress so far
+
 ## Completed
 
 John: Done (Event List back end, change some format)
@@ -75,3 +77,130 @@ Jie: Done (image mostly done, Profile logic done/needs back end)
 Paola: Done (habit list)
 
 Zarif: Done (Following/followers/requests still working)
+
+
+URGENT ACTION ITEMS for FRIDAY DEADLINE (project part 3)
+
+EVERYONE:
+* UPDATES MOCKUPS
+    * If you have made ANY changes to UI or created new screens, add them!!!
+* EVERYONE CLOSE AND COMMENT YOUR ISSUES 
+* UML
+    * Update UML with the classes you’ve created so far.
+    * Reverse engineer UML from CRC cards.
+* COMMENT EVERYTHING
+    * Comment your code in JAVADOC style
+    * Do NOT need to generate an html file
+* BE READY TO MERGE
+    * Review any PRs assigned to you
+
+
+INDIVIDUAL:
+NOTE: for testing:
+Intent testing should be performed for every covered activity
+Unit testing should be performed per function.
+
+* Aparna:
+  * TESTING:
+    * Intent testing for maps
+    * Intent testing for sharing
+    * Unit testing (JUNIT) for maps.
+  * Merging:
+    * Finish integrating maps with back-end. (Collab with John)
+
+* Paola:
+  * TESTING:
+    * Unit testing for Habit-related functions (JUNIT)
+    * Switching between home, list activity, detailed view, edit habit, add habit, activities (INTENT testing)
+  * Functionality:
+    * Finish Habits, editing and deleting, detailed view.
+  * BACKLOG:
+    * Create labels for risk assessment and story points. (This will count towards addressing TA feedback) 
+  * CRC:
+    * Update CRC to fit HAs feedback
+
+* Nick:
+  * TESTING:
+    * Intent testing for bottom nav.
+    * Progress diagram, unit test (JUNIT) and intent test.
+  * GITHUB:
+    * Add a one-line description of wiki pages in the "home"
+  * Functionality:
+    * Connect progress to back-end
+
+* John:
+  * GITHUB:
+    * SET UP GITHUB ACTIONS
+  * TESTING:
+    * Unit testing surrounding Habit Events (JUNIT)
+    * Intent testing surrounding Habit Events (edit view, add view, list view)
+  * Functionality:
+    * Incorporate Aparna's location changes. (Collab with Aparna)
+    * "Title" of Habit Event should be the date + the habit it belongs to
+
+* Jie:
+  * Functionality:
+    * Get Login working. Priority #1
+    * Get Logout working. (Would be nice, not 100% necessary)
+  * GITHUB:
+    * Move MEETING MINUTES to Wiki
+  * TESTING:
+    * Intent testing for Login/Logout
+    * Unit testing (JUNIT) for login page and logout
+
+* Zarif
+  * TESTING:
+    * Database Manager unit testing (JUNIT)
+    * Intent testing for FRIENDS in profile page (followers, following, etc...)
+    * JUNIT for FRIENDS in profile page (followers, following, etc...)
+
+
+
+
+_____________________
+
+TESTING FAQ:
+    * Do all test cases have to pass?
+        * Nope, they only care about code coverage. Code coverage should be between 90-100%
+    * If a feature hasn’t been developed, don’t write a test case
+    * Things that aren’t finished are not expected to pass
+
+_____________________
+
+NOTES ON INDIVIDUAL'S PROGRESS:
+
+* Zarif will push SharedInfo asap
+  * Everyone else, pull the file and use it to avoid hardcoding username.
+
+* Jie
+    * Connect to database -> add a user document.
+        * Add empty arraylist for followers, following, etc…
+        * Populate username and password (password should be a hash)
+    * Call setCurrentUser(username);
+    * Bottom nav bar shouldn’t be there during login screen
+    * Transfer user to home page when logged in.
+    * User should be able to log out from “profile”
+    * Delete decrypt stuff (see User class, it should just be one line)
+    * Clear fields when user logs out.
+    * DEADLINE: tomorrow night (Wednesday 11pm) everyone depends on this.
+
+* Nick:
+    * ideas:
+        * 1: total amount of events  —> based on total count
+        * 2: consistency —> ability to stick to plan (aka what you’ve been doing so far)
+    * CONCLUSION: show graph. keep percentage, but add a little description to what description means.
+
+
+* JOHN:
+  * In the future (not for Friday) create a "detail view" activity, to view the details of a habit event.
+    * Can you please make an issue for this John?
+
+
+_______________________
+DATABASE INTERACTION DISCUSSION:
+
+When you’re getting something from the database, always check if it’s null.
+User - initialize empty lists, pass onto hashmap. BE CAREFUL WITH MISSPELLING.
+Habit and HabitEvent - it’s ok to have null fields/ null values.
+
+
