@@ -17,27 +17,27 @@ CCID: jie - GitHub Username: Jie-F
 
 ## Model Documentation
 
--[[Database Schematic|Database Schema]]: Database Structure
+-[[Database Schematic|Database Schema]]: Database Structure in firebase
 
 ## UI Mockups
--[[List of Habits for today|Habits For Today]] 
+-[[List of Habits for today|Habits For Today]] Home screen habit list
 
--[[View/Edit Habit Event List|Habit_Event_Mockup]] 
+-[[View/Edit Habit Event List|Habit_Event_Mockup]] View and Edit a habit event
 
--[[Sharing Habits|Habit Sharing Mockup]]
+-[[Sharing Habits|Habit Sharing Mockup]] View user shared habits
 
--[[List of Habits|All Habits List]]
+-[[List of Habits|All Habits List]] View all user habits
 
--[[Add/Edit Habit|Add or Edit Habit Mockup]]
+-[[Add/Edit Habit|Add or Edit Habit Mockup]] Adding new habit, or edit existing
 
--[[View Habit|View Habit Details]]
+-[[View Habit|View Habit Details]] Viewing a habit
 
--[[Profile/Login|Profile, People List, and Login Register Mockups]]
+-[[Profile/Login|Profile, People List, and Login Register Mockups]] Profile screen, followers/following, and logging in
 
 
 ## Other Documentation
 -[[CRC Outline|CRC]]
 
--[[TA Meetings|TA Meetings]]
+-[[TA Meetings|TA Meetings]] Weekly TA Meetings documentation
 
--[[Weekly Sprints|Weekly Sprint Planning]]
+-[[Weekly Sprints|Weekly Sprint Planning]] Weekly goals for meetings
