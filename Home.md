@@ -24,6 +24,8 @@ CCID: jie - GitHub Username: Jie-F
 
 -[[View/Edit Habit Event List|Habit_Event_Mockup]] View and Edit a habit event
 
+-[[Progress of Habit|Progress of a habit]] Shows the progress graph of how closely the user followed ideal path
+
 -[[Sharing Habits|Habit Sharing Mockup]] View user shared habits
 
 -[[List of Habits|All Habits List]] View all user habits
