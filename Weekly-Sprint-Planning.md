@@ -199,7 +199,7 @@ NOTES ON INDIVIDUAL'S PROGRESS:
     * Maps UI has been integrated, will continue to work with John to efficiently save captured location data.
     * Intent tests created to Sharing, Maps, Location
     * UML updates
-    * Update habit event mockup on wiki-age
+    * Update habit event mockup on wiki Page
 
 
 
