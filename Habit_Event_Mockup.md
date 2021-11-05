@@ -1,4 +1,4 @@
-[[https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/HabitEvent_Mockup.png|alt=Habit_Event_Mockup]]
+[[https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/habitEventUI.png]]
 
 # Requirements
 This mockup includes the following requirements. 
