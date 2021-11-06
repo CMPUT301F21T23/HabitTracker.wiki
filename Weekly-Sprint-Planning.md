@@ -215,9 +215,13 @@ Habit and HabitEvent - it’s ok to have null fields/ null values.
 
 ## Agenda
 
-1. Recap on what we need to do better from Part 3 checkpoint.
+1. Recap on what we need to do better from Part 3 checkpoint, UML, CRC, testing.
 
-2. Discuss 
+2. Discuss improvements on current UI and logic, ex: progress, map, add habit event.
+
+3. Discuss bugs found within the app, like map, deleting habit, the progress graph
+
+4. Discuss changes needed in the database schema.
 
 ## Goals for 11/13/2021
 
