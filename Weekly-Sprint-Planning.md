@@ -211,4 +211,23 @@ When you’re getting something from the database, always check if it’s null.
 User - initialize empty lists, pass onto hashmap. BE CAREFUL WITH MISSPELLING.
 Habit and HabitEvent - it’s ok to have null fields/ null values.
 
+# Meeting 11/6/2021
+
+## Agenda
+
+1. Recap on what we need to do better from Part 3 checkpoint.
+
+2. Discuss 
+
+## Goals for 11/13/2021
+
+Aparna: Fragment for a user to confirm location, remove intermediate map screen, pass data back Possibly change add event fragment to activity if too difficult. UML. (check compatability)
+
+John: replace all custom database functions with database manager, Make activity for details, UML.
+
+Zarif: Sharing screen, sharing follower list, follower request
+
+Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, progress on left
+
+Jie: Jie user unit test/ shared info, image update. Camera within app. static username in profile to set to the current user.
 
