@@ -221,13 +221,15 @@ Habit and HabitEvent - it’s ok to have null fields/ null values.
 
 ## Goals for 11/13/2021
 
-Aparna: Fragment for a user to confirm location, remove intermediate map screen, pass data back Possibly change add event fragment to activity if too difficult. UML. (check compatability)
+Aparna: Fragment for a user to confirm location, remove intermediate map screen, pass data back Possibly change add event fragment to activity if too difficult. UML. (check compatibility)
 
 John: replace all custom database functions with database manager, Make activity for details, UML.
 
 Zarif: Sharing screen, sharing follower list, follower request
 
-Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, progress on left
+Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, progress on left, UML. CRC.
 
-Jie: Jie user unit test/ shared info, image update. Camera within app. static username in profile to set to the current user.
+Jie: Jie user unit test/ shared info, image update. Camera within app. static username in profile to set to the current user. UML.
+
+Paola: replace database management functions in habit activity, delete habit events when deleting habit, testing habit, auto gen key for habit. UML. 
 
