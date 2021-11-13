@@ -223,7 +223,7 @@ Habit and HabitEvent - it’s ok to have null fields/ null values.
 
 4. Discuss changes needed in the database schema.
 
-## Goals for 11/13/2021
+## Goals for 11/14/2021
 
 Aparna: Fragment for a user to confirm location, remove intermediate map screen, pass data back Possibly change add event fragment to activity if too difficult. UML. (check compatibility)
 
