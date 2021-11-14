@@ -247,30 +247,32 @@ Paola: replace database management functions in habit activity, delete habit eve
 
 ## Completed Goals
 
-Aparna:
+Aparna: Done, remove intermediate step, refined map location activity
 
-John:
+John: updated habit event list to use DBmanager, added new habit event activity
 
-Zarif:
+Zarif: completed sharing, and UML
 
-Nick:
+Nick: added progress stats, 
 
-Jie:
+Jie: unit tests done, image from library integrating
 
-Paola:
+Paola: back end, testing
 
 ##Goals for 11/20/2021
 
-Aparna:
+Everyone: UML, intent/unit testing
 
-John:
+Aparna: complete user stories related to location, intent testing for maps/other testing with John
 
-Zarif:
+John: habitevent add activity, testing DatePicker/Dateconverter/customHabitList, etc.
 
-Nick:
+Zarif: update UI mockups, route to progress activity from sharing, profile bug #140
 
-Jie:
+Nick: change order of habits, database manager tests, progress activity username
 
-Paola:
+Jie: complete user story related to photos
+
+Paola: auto gen key, public private habits, finish tests
 
 # Meeting 11/20/2021
