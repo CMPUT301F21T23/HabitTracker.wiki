@@ -231,9 +231,46 @@ John: replace all custom database functions with database manager, Make activity
 
 Zarif: Sharing screen, sharing follower list, follower request
 
-Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, progress on left, UML. CRC.
+Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, UML. CRC.
 
 Jie: Jie user unit test/ shared info, image update. Camera within app. static username in profile to set to the current user. UML.
 
 Paola: replace database management functions in habit activity, delete habit events when deleting habit, testing habit, auto gen key for habit. UML. 
 
+# Meeting 11/14/2021
+
+## Agenda
+
+1. Update on current Progress of recently assigned issues.
+
+2. Discuss and assign remaining requirements to be done for next week
+
+## Completed Goals
+
+Aparna:
+
+John:
+
+Zarif:
+
+Nick:
+
+Jie:
+
+Paola:
+
+##Goals for 11/20/2021
+
+Aparna:
+
+John:
+
+Zarif:
+
+Nick:
+
+Jie:
+
+Paola:
+
+# Meeting 11/20/2021
