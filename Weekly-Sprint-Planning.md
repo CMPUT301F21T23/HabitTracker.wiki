@@ -259,7 +259,7 @@ Jie: unit tests done, image from library integrating
 
 Paola: back end, testing
 
-##Goals for 11/20/2021
+## Goals for 11/20/2021
 
 Everyone: UML, intent/unit testing
 
