@@ -253,7 +253,7 @@ John: updated habit event list to use DBmanager, added new habit event activity
 
 Zarif: completed sharing, and UML
 
-Nick: added progress stats, 
+Nick: added progress stats, fixed github testing, fixed some wiki issues
 
 Jie: unit tests done, image from library integrating
 
