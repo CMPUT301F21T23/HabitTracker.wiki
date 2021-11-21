@@ -294,7 +294,7 @@ Zarif: Done: updated UI mockups, sharing to progress logic,
 
 Aparna: Done: finished map activity
 
-## For 11/26/2021
+## For 11/27/2021
 
 Everyone: JavaDoc (especially at top of class and onCreate()), CRC
 
