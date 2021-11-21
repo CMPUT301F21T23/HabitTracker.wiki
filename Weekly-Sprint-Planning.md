@@ -309,3 +309,11 @@ Paola: update habits UI, habit add/edit to activity, prefilled, view/edit screen
 Nick: habit list view content, UML
 
 John: make sure images work with new habitevents UI, move buttons down to bottom,
+
+#TA Meeting 11/23/2021
+
+## Agenda
+
+1. Ask about UML and CRC
+
+2. Show new UI if possible
