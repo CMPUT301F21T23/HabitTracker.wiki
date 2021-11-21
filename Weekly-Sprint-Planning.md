@@ -276,3 +276,36 @@ Jie: complete user story related to photos
 Paola: auto gen key, public private habits, finish tests
 
 # Meeting 11/20/2021
+
+## Agenda
+
+
+## Completed:
+
+Nick: Done: database manager tests, change order of habits
+
+Paola: Done: change title of habit to display field, fix habit event async errors
+
+Jie: Done: image and camera working with database
+
+John: Done: changed organization of habit events into habits, testing for date util/other util
+
+Zarif: Done: updated UI mockups, sharing to progress logic, 
+
+Aparna: Done: finished map activity
+
+## For 11/26/2021
+
+Everyone: JavaDoc (especially at top of class and onCreate()), CRC
+
+Zarif: toast and info tag, UML
+
+Jie: login info feed back (not toasts) and highlights in color on fail, test fields in middle buttons at bottom, buttons too wide, change buttons side by side. Logo above textedits, profile UI (move buttons down)
+
+Aparna: link to new event activity, intent test habit events, logo for app/color of app, set logo on top of every screen, testing, UML
+
+Paola: update habits UI, habit add/edit to activity, prefilled, view/edit screen, feedback to user
+
+Nick: habit list view content, UML
+
+John: make sure images work with new habitevents UI, move buttons down to bottom,
