@@ -308,7 +308,7 @@ Paola: update habits UI, habit add/edit to activity, prefilled, view/edit screen
 
 Nick: habit list view content, UML
 
-John: make sure images work with new habitevents UI, move buttons down to bottom,
+John: make sure images work with new habitevents UI, move buttons down to bottom, feedback after adding an event.
 
 #TA Meeting 11/23/2021
 
