@@ -1,11 +1,11 @@
 
-![](https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/UI_MockupA1.png)
+![](https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/MockupZ3.png)
 
 
 
 
 
-This Mockup covers the following requirements:
+This UI mockup covers the following requirements:
 
 ## US 05.01.01
 
