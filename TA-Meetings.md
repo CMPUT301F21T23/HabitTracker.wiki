@@ -118,4 +118,98 @@ The group is planning to meet with the TA that graded our assignment to ask more
 * Paola will create labels for points and risk assessment.
 * The team will split up testing between themselves
 
+# 11/16/2021 TA Meeting
+## Attendance
+ - yongquan
+ - wielgus
+ - Jie (online)
+ - aparna4
+ - Zarif
+ - Paola
 
+Agenda:
+Demo day + feedback
+
+Meeting Notes:
+PRESENTATION NOTES
+* Should have presented a video. Or gifs.
+* Presentation is 100000% aimed at customer. Only show stuff that would be relevant to a customer.
+    * ie. don’t spend time going over login screen, the user doesn’t care about all the error checking you’re doing.
+* Our UI is “disgusting” make it prettier
+
+
+TOP 3 UI PRIORITIES
+* Color
+* Arrangement
+* Feedback
+
+COLORS
+* Make a logo
+    * Don’t but “habit tracker” at the top bar. Put the logo there
+* Play with color combinations
+
+
+FEEDBACK
+* Improve feedback to user
+* After adding a habit 
+    * Take user to habit detail view
+* After adding a habit event
+    * Take user to habit event detail view
+
+LOGIN PAGE FEATURES:
+* Important messages shouldn’t be a toast. They should be persistent
+    * When a user inputs something wrong, make it noticeable.
+    * ie. If the problem is they entered the wrong password, maybe paint the password field red. Up to you
+
+ON LIST VIEWS
+* Title of list should be a single word (or very few words).
+* Title of list should stand out more.
+* The list itself is too cluttered. Increase the padding/margins if you want to fit all that information in one go.
+* Make the small test bigger, this is too small. Even if you have to scale all text up. The smallest text size is too small.
+* Maybe indent the second line to make it distinct from the first line
+
+HABIT DETAIL VIEW
+* Edits detail
+* Delete heading for progress (repeating words)
+* Fit all days of the week in a single line
+* Change date to start to “date”
+* Scheduled heading reword.
+* Centre “Habittracker”
+* Move edit and delete buttons down.
+* Put a tab that says “events”
+    * Here put the list of habit events for this habit
+
+LOGIN PAGE:
+* Move everything to the centre. There is a lot of white space
+* Maybe move everything down and put the logo on top?
+* Buttons are way too wide. Make it not too small, not too large
+* Give better user feedback. Red little tag under the edit text view that say’s what’s wrong.
+* Change colours
+
+PROFILE PAGE:
+* Move everything to the centre. There is a lot of white space. ADD SOMETHING. ANYTHING. It’s too empty
+* Maybe display a preview on followers following and requests
+* Maybe show the name of the client BETTER. BIGGER. NICER. It’s so small right now
+
+TIPS ON UI
+* Should be compatible in many types of phones:
+* Make font size dependent on size of button
+* Make button size dependent on size of activity
+
+HABIT EVENT DETAIL
+* Padding to the left. Everything is too close to the left edge of the screen
+* Image needs to be centred and possibly resized.
+
+GEOLOCATION
+* Centre to current location when you open the map
+* Make it look so that it’s within out app.
+    * Reduce the size of the Map
+
+# 11/16/2021 TA Meeting
+## Attendance
+-TBD
+
+Agenda:
+Go over changes we made to the UI
+Go over UML and CRC cards, check if we are on the right track
+Ask question regarding unit testing and dealing with the database
