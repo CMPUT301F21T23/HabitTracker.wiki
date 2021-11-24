@@ -213,3 +213,20 @@ Agenda:
 Go over changes we made to the UI
 Go over UML and CRC cards, check if we are on the right track
 Ask question regarding unit testing and dealing with the database
+
+# 2021-11-23 TA Meeting
+## Attendance
+ - yongquan
+ - wielgus
+ - Jie
+ - aparna4
+ - Zarif
+ - Paola
+
+* He gave us feedback on Github. If we have questions, we can leave a comment and our TA can ask our marker.
+* Our sprint planning wasn't perfect but they didn't deduct marks. Latest sprint planning should be at the top, not bottom.
+* We didn't focus on user stories, so we weren't following Scrum perfectly.
+* UML should be in layers, and just in one page. We can use color coding.
+* Our Github use with creating issues can be improved. Make issues even for simple bugs.
+* Our UI is fine. Fix the issues he mentioned, and we're good. We just focused a lot on it last week since it was our presentation.
+* Our final presentation is November 30. Make a presentation, and have videos within it. No live demos. Be prepared to do a live demo, but only do it when asked. 5-6 minutes. He thinks it's an in-person presentation, but they had some issues so it might change.
