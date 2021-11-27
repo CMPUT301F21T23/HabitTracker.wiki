@@ -6,20 +6,6 @@
 
 2. Final push for final deadline.
 
-## Completed Tasks:
-
-Aparna: Done: Ready for PR / logo 
-
-Jie: Done: Feedback, Changed login screen, changed profile screen, waiting for logo
-
-Zarif: Done: UML updated, Feedback in sharing done.
-
-Nick: Done: Changed habit list view, 
-
-Paola: Done: View/Edit, add screen
-
-John: Done: habit event edit/add
-
 ## For Final Checkpoint
 
 Everyone:
@@ -43,6 +29,21 @@ Aparna: Change logo color, remove top bar
 Nick: change colors
 
 Zarif: sharing screen text colors
+
+## Completed Tasks:
+
+Aparna: Done: Ready for PR / logo 
+
+Jie: Done: Feedback, Changed login screen, changed profile screen, waiting for logo
+
+Zarif: Done: UML updated, Feedback in sharing done.
+
+Nick: Done: Changed habit list view, 
+
+Paola: Done: View/Edit, add screen
+
+John: Done: habit event edit/add
+
 
 # Meeting 11/20/2021
 
