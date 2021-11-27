@@ -310,10 +310,49 @@ Nick: habit list view content, UML
 
 John: make sure images work with new habitevents UI, move buttons down to bottom, feedback after adding an event.
 
-#TA Meeting 11/23/2021
+# Meeting 11/27/2021
 
 ## Agenda
 
-1. Ask about UML and CRC
+1. Progress on tasks
 
-2. Show new UI if possible
+2. Final push for final deadline.
+
+## Completed Tasks:
+
+Aparna: Done: Ready for PR / logo 
+
+Jie: Done: Feedback, Changed login screen, changed profile screen, waiting for logo
+
+Zarif: Done: UML updated, Feedback in sharing done.
+
+Nick: Done: Changed habit list view, 
+
+Paola: Done: View/Edit, add screen
+
+John: Done: habit event edit/add
+
+## For Final Checkpoint
+
+Everyone:
+ UML, UI Mockups, Testing, Backlog, Create issues on TA feedback, CRC, Presentation
+
+Merge PR Order: 
+
+1. John
+2. Aparna
+3. Nick
+4. Poala
+
+Poala: delete habit bug where habit stays on home/list activities, add habit button
+
+John: Scale image, UI colors, padding, remove back button
+
+Jie Scale image, logo in profile, delete image in database(if time)
+
+Aparna: Change logo color, remove top bar
+
+Nick: change colors
+
+Zarif: sharing screen text colors
+
