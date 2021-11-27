@@ -1,60 +1,147 @@
-# 10/16/2021 Meeting
+# Meeting 11/27/2021
 
 ## Agenda
 
-1. Assign initial tasks for each member to work on for the week, specifically UI, basic classes, maps/images, UML, firestore.
+1. Progress on tasks
 
-2. Communicate the general flow of the program and come to an agreement on basic logic.
+2. Final push for final deadline.
 
-3. Draw a rough outline of what we think UI should look like, color scheme, and screen transition
+## Completed Tasks:
 
-## Goals for 10/23/2021:
-Merging of all UI: Nick
+Aparna: Done: Ready for PR / logo 
 
-Image upload/display: Jie
+Jie: Done: Feedback, Changed login screen, changed profile screen, waiting for logo
 
-Geolocation using google maps: Aparna
+Zarif: Done: UML updated, Feedback in sharing done.
 
-Database server connection/data models: Zarif
+Nick: Done: Changed habit list view, 
 
-UML Diagrams/Basic: John
+Paola: Done: View/Edit, add screen
 
-Object Classes(based on CRC): Paola
+John: Done: habit event edit/add
 
-# 10/23/2021 Meeting
+## For Final Checkpoint
+
+Everyone:
+ UML, UI Mockups, Testing, Backlog, Create issues on TA feedback, CRC, Presentation
+
+Merge PR Order: 
+
+1. John
+2. Aparna
+3. Nick
+4. Poala
+
+Poala: delete habit bug where habit stays on home/list activities, add habit button
+
+John: Scale image, UI colors, padding, remove back button
+
+Jie Scale image, logo in profile, delete image in database(if time)
+
+Aparna: Change logo color, remove top bar
+
+Nick: change colors
+
+Zarif: sharing screen text colors
+
+# Meeting 11/20/2021
 
 ## Agenda
 
-1. Discuss what each group member has completed/progressed on for their assigned task
 
-2. General talk about where the project is headed based on completed work so far.
+## Completed:
 
-3. Discuss and assign new tasks for each member to work on, specifically, program back-end logic(habit list/freinds list/habit event list) and some extra features(progress/maps/login).
+Nick: Done: database manager tests, change order of habits
 
-## Completed Goals:
-Aparna: Done (working map in test app, current location, map markers)
+Paola: Done: change title of habit to display field, fix habit event async errors
 
-Zarif: Done (firestore-collections, database test cases, backend database management)
+Jie: Done: image and camera working with database
 
-Paola: Done (back end classes, on pull request,hash password)
+John: Done: changed organization of habit events into habits, testing for date util/other util
 
-John: Done (UML)
+Zarif: Done: updated UI mockups, sharing to progress logic, 
 
-Jie: Incomplete (image upload/display)
+Aparna: Done: finished map activity
 
-## Goals for 11/2/2021:
+## For 11/27/2021
 
-John: Habit Event List Back End
+Everyone: JavaDoc (especially at top of class and onCreate()), CRC
 
-Zarif: Friend Request List
+Zarif: toast and info tag, UML
 
-Paola: Habit List / Habits for today
+Jie: login info feed back (not toasts) and highlights in color on fail, test fields in middle buttons at bottom, buttons too wide, change buttons side by side. Logo above textedits, profile UI (move buttons down)
 
-Jie: User/password login / logout; Fix the Profile page UI
+Aparna: link to new event activity, intent test habit events, logo for app/color of app, set logo on top of every screen, testing, UML
 
-Aparna: Continue on map UI / geolocation in database
+Paola: update habits UI, habit add/edit to activity, prefilled, view/edit screen, feedback to user
 
-Nick: Progress of a habit
+Nick: habit list view content, UML
+
+John: make sure images work with new habitevents UI, move buttons down to bottom, feedback after adding an event.
+
+# Meeting 11/14/2021
+
+## Agenda
+
+1. Update on current Progress of recently assigned issues.
+
+2. Discuss and assign remaining requirements to be done for next week
+
+## Completed Goals
+
+Aparna: Done, remove intermediate step, refined map location activity
+
+John: updated habit event list to use DBmanager, added new habit event activity
+
+Zarif: completed sharing, and UML
+
+Nick: added progress stats, fixed github testing, fixed some wiki issues
+
+Jie: unit tests done, image from library integrating
+
+Paola: back end, testing
+
+## Goals for 11/20/2021
+
+Everyone: UML, intent/unit testing
+
+Aparna: complete user stories related to location, intent testing for maps/other testing with John
+
+John: habitevent add activity, testing DatePicker/Dateconverter/customHabitList, etc.
+
+Zarif: update UI mockups, route to progress activity from sharing, profile bug #140
+
+Nick: change order of habits, database manager tests, progress activity username
+
+Jie: complete user story related to photos
+
+Paola: auto gen key, public private habits, finish tests
+
+# Meeting 11/6/2021
+
+## Agenda
+
+1. Recap on what we need to do better from Part 3 checkpoint, UML, CRC, testing.
+
+2. Discuss improvements on current UI and logic, ex: progress, map, add habit event.
+
+3. Discuss bugs found within the app, like map, deleting habit, the progress graph
+
+4. Discuss changes needed in the database schema.
+
+## Goals for 11/14/2021
+
+Aparna: Fragment for a user to confirm location, remove intermediate map screen, pass data back Possibly change add event fragment to activity if too difficult. UML. (check compatibility)
+
+John: replace all custom database functions with database manager, Make activity for details, UML.
+
+Zarif: Sharing screen, sharing follower list, follower request
+
+Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, UML. CRC.
+
+Jie: Jie user unit test/ shared info, image update. Camera within app. static username in profile to set to the current user. UML.
+
+Paola: replace database management functions in habit activity, delete habit events when deleting habit, testing habit, auto gen key for habit. UML. 
 
 # 11/2/2021 Meeting
 
@@ -211,148 +298,60 @@ When you’re getting something from the database, always check if it’s null.
 User - initialize empty lists, pass onto hashmap. BE CAREFUL WITH MISSPELLING.
 Habit and HabitEvent - it’s ok to have null fields/ null values.
 
-# Meeting 11/6/2021
+# 10/23/2021 Meeting
 
 ## Agenda
 
-1. Recap on what we need to do better from Part 3 checkpoint, UML, CRC, testing.
+1. Discuss what each group member has completed/progressed on for their assigned task
 
-2. Discuss improvements on current UI and logic, ex: progress, map, add habit event.
+2. General talk about where the project is headed based on completed work so far.
 
-3. Discuss bugs found within the app, like map, deleting habit, the progress graph
+3. Discuss and assign new tasks for each member to work on, specifically, program back-end logic(habit list/freinds list/habit event list) and some extra features(progress/maps/login).
 
-4. Discuss changes needed in the database schema.
+## Completed Goals:
+Aparna: Done (working map in test app, current location, map markers)
 
-## Goals for 11/14/2021
+Zarif: Done (firestore-collections, database test cases, backend database management)
 
-Aparna: Fragment for a user to confirm location, remove intermediate map screen, pass data back Possibly change add event fragment to activity if too difficult. UML. (check compatibility)
+Paola: Done (back end classes, on pull request,hash password)
 
-John: replace all custom database functions with database manager, Make activity for details, UML.
+John: Done (UML)
 
-Zarif: Sharing screen, sharing follower list, follower request
+Jie: Incomplete (image upload/display)
 
-Nick: Progress part, mores stats, update view/edit screen, update firebase schema for progress, database manager test, UML. CRC.
+## Goals for 11/2/2021:
 
-Jie: Jie user unit test/ shared info, image update. Camera within app. static username in profile to set to the current user. UML.
+John: Habit Event List Back End
 
-Paola: replace database management functions in habit activity, delete habit events when deleting habit, testing habit, auto gen key for habit. UML. 
+Zarif: Friend Request List
 
-# Meeting 11/14/2021
+Paola: Habit List / Habits for today
 
-## Agenda
+Jie: User/password login / logout; Fix the Profile page UI
 
-1. Update on current Progress of recently assigned issues.
+Aparna: Continue on map UI / geolocation in database
 
-2. Discuss and assign remaining requirements to be done for next week
+Nick: Progress of a habit
 
-## Completed Goals
-
-Aparna: Done, remove intermediate step, refined map location activity
-
-John: updated habit event list to use DBmanager, added new habit event activity
-
-Zarif: completed sharing, and UML
-
-Nick: added progress stats, fixed github testing, fixed some wiki issues
-
-Jie: unit tests done, image from library integrating
-
-Paola: back end, testing
-
-## Goals for 11/20/2021
-
-Everyone: UML, intent/unit testing
-
-Aparna: complete user stories related to location, intent testing for maps/other testing with John
-
-John: habitevent add activity, testing DatePicker/Dateconverter/customHabitList, etc.
-
-Zarif: update UI mockups, route to progress activity from sharing, profile bug #140
-
-Nick: change order of habits, database manager tests, progress activity username
-
-Jie: complete user story related to photos
-
-Paola: auto gen key, public private habits, finish tests
-
-# Meeting 11/20/2021
+# 10/16/2021 Meeting
 
 ## Agenda
 
+1. Assign initial tasks for each member to work on for the week, specifically UI, basic classes, maps/images, UML, firestore.
 
-## Completed:
+2. Communicate the general flow of the program and come to an agreement on basic logic.
 
-Nick: Done: database manager tests, change order of habits
+3. Draw a rough outline of what we think UI should look like, color scheme, and screen transition
 
-Paola: Done: change title of habit to display field, fix habit event async errors
+## Goals for 10/23/2021:
+Merging of all UI: Nick
 
-Jie: Done: image and camera working with database
+Image upload/display: Jie
 
-John: Done: changed organization of habit events into habits, testing for date util/other util
+Geolocation using google maps: Aparna
 
-Zarif: Done: updated UI mockups, sharing to progress logic, 
+Database server connection/data models: Zarif
 
-Aparna: Done: finished map activity
+UML Diagrams/Basic: John
 
-## For 11/27/2021
-
-Everyone: JavaDoc (especially at top of class and onCreate()), CRC
-
-Zarif: toast and info tag, UML
-
-Jie: login info feed back (not toasts) and highlights in color on fail, test fields in middle buttons at bottom, buttons too wide, change buttons side by side. Logo above textedits, profile UI (move buttons down)
-
-Aparna: link to new event activity, intent test habit events, logo for app/color of app, set logo on top of every screen, testing, UML
-
-Paola: update habits UI, habit add/edit to activity, prefilled, view/edit screen, feedback to user
-
-Nick: habit list view content, UML
-
-John: make sure images work with new habitevents UI, move buttons down to bottom, feedback after adding an event.
-
-# Meeting 11/27/2021
-
-## Agenda
-
-1. Progress on tasks
-
-2. Final push for final deadline.
-
-## Completed Tasks:
-
-Aparna: Done: Ready for PR / logo 
-
-Jie: Done: Feedback, Changed login screen, changed profile screen, waiting for logo
-
-Zarif: Done: UML updated, Feedback in sharing done.
-
-Nick: Done: Changed habit list view, 
-
-Paola: Done: View/Edit, add screen
-
-John: Done: habit event edit/add
-
-## For Final Checkpoint
-
-Everyone:
- UML, UI Mockups, Testing, Backlog, Create issues on TA feedback, CRC, Presentation
-
-Merge PR Order: 
-
-1. John
-2. Aparna
-3. Nick
-4. Poala
-
-Poala: delete habit bug where habit stays on home/list activities, add habit button
-
-John: Scale image, UI colors, padding, remove back button
-
-Jie Scale image, logo in profile, delete image in database(if time)
-
-Aparna: Change logo color, remove top bar
-
-Nick: change colors
-
-Zarif: sharing screen text colors
-
+Object Classes(based on CRC): Paola
