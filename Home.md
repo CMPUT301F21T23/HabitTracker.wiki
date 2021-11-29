@@ -19,6 +19,10 @@ CCID: jie - GitHub Username: Jie-F
 
 -[[Database Schematic|Database Schema]]: Database Structure in firebase
 
+## Object-Oriented Analysis
+
+- [UML Diagram](https://github.com/CMPUT301F21T23/HabitTracker/wiki/UML-Diagram) : UML Diagram
+
 ## UI Mockups
 -[[List of Habits for today|Habits For Today]] Home screen habit list
 
