@@ -45,3 +45,5 @@ CCID: jie - GitHub Username: Jie-F
 -[[TA Meetings|TA Meetings]] Weekly TA Meetings documentation
 
 -[[Weekly Sprints|Weekly Sprint Planning]] Weekly goals for meetings
+
+-[Meeting Minutes](https://github.com/CMPUT301F21T23/HabitTracker/tree/dev/doc/minutes)
