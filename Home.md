@@ -28,11 +28,13 @@ CCID: jie - GitHub Username: Jie-F
 
 -[[View/Edit Habit Event List|Habit_Event_Mockup]] View and Edit a habit event
 
--[[Progress of Habit|Progress of a habit]] Shows the progress graph of how closely the user followed ideal path
+-[[Progress of Habit|Progress of a habit]] Shows the progress graph of how closely the user followed the ideal path
 
 -[[Sharing Habits|Habit Sharing Mockup]] View user shared habits
 
 -[[List of Habits|All Habits List]] View all user habits
+
+-[[Reordering Habits|Reordering Habits]] Change the order the habit appear in the list
 
 -[Add Habit](https://github.com/CMPUT301F21T23/HabitTracker/wiki/Add-Habit)  Adding new habit
 
