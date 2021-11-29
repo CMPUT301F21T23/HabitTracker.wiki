@@ -46,4 +46,4 @@ CCID: jie - GitHub Username: Jie-F
 
 -[[Weekly Sprints|Weekly Sprint Planning]] Weekly goals for meetings
 
--[Meeting Minutes](https://github.com/CMPUT301F21T23/HabitTracker/tree/dev/doc/minutes) Exported from Google Docs
+-[Meeting Minutes](https://github.com/CMPUT301F21T23/HabitTracker/tree/main/doc/minutes) Exported from Google Docs
