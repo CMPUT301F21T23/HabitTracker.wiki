@@ -1,4 +1,4 @@
-![Just use your imagination :)](https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/2021-11-05%20Login%20UI%20Mockup.PNG)
+![Just use your imagination :)](https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/2021-11-29%20Profile_Login_Follows%20UI.png)
 
 # Requirements:
 
