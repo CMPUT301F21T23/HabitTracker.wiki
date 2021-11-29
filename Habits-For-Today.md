@@ -1,4 +1,4 @@
-[[https://github.com/CMPUT301F21T23/HabitTracker/blob/main/doc/ui_mockups/HomeUIMockup.png|alt=HomeUIMockup.png]]
+![](https://github.com/CMPUT301F21T23/HabitTracker/blob/dev/doc/ui_mockups/HomeUIMockup2.png)
 
 # Requirements:
 
