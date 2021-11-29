@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/CMPUT301F21T23/HabitTracker/dev/doc/DatabaseSchema.png)
+![](https://github.com/CMPUT301F21T23/HabitTracker/blob/dev/doc/DatabaseSchema.png)
 
 # Collections
 There are the following collections that will manage HabitTracker data on Cloud Firestore.
