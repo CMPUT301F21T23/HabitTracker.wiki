@@ -30,8 +30,9 @@ CCID: jie - GitHub Username: Jie-F
 
 -[[List of Habits|All Habits List]] View all user habits
 
-- [Add Habit](https://github.com/CMPUT301F21T23/HabitTracker/wiki/Add-Habit) Adding new habit
-- [Edit Habit](https://github.com/CMPUT301F21T23/HabitTracker/wiki/Edit-Habit)Edit existing habit
+-[Add Habit](https://github.com/CMPUT301F21T23/HabitTracker/wiki/Add-Habit)  Adding new habit
+
+-[Edit Habit](https://github.com/CMPUT301F21T23/HabitTracker/wiki/Edit-Habit) Edit existing habit
 
 -[[View Habit|View Habit Details]] Viewing a habit
 
