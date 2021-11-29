@@ -1,1 +1,0 @@
-[[https://github.com/CMPUT301F21T23/HabitTracker/blob/dev/doc/ui_mockups/UML-Page-1.drawio.png]]
